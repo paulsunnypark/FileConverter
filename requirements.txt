@@ -4,5 +4,5 @@
 pywin32==306
 fastapi==0.92.0
 uvicorn==0.20.0
-python-multipart==0.0.5
+python-multipart==0.0.37
 comtypes==1.1.14 
